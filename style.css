@@ -1,0 +1,154 @@
+/* Pengaturan dasar halaman */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAF8F5; /* Warna krem lembut seperti kanvas */
+    color: #2C2C2C; /* Teks abu-abu gelap agar nyaman dibaca */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Bagian Header */
+header {
+    background-color: #3E2723; /* Cokelat tua khas kayu/tradisional Yogya */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    margin-top: 8px;
+    font-size: 15px;
+    color: #E0D7D0;
+}
+
+/* Menu Navigasi */
+nav {
+    background-color: #5D4037;
+    text-align: center;
+    padding: 12px 0;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #FFD54F; /* Aksen kuning keemasan saat kursor diarahkan */
+    text-decoration: underline;
+}
+
+/* Area Konten Utama */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E0D7D0;
+    border-radius: 6px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: #3E2723;
+    border-bottom: 2px solid #A1887F;
+    padding-bottom: 6px;
+    margin-top: 25px;
+}
+
+/* Penataan Gambar Koleksi */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border: 4px solid #EFEBE9;
+    border-radius: 4px;
+}
+
+/* Tabel Informasi Koleksi (jika ada di index.html) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #D7CCC8;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #EFEBE9;
+    color: #3E2723;
+}
+
+/* Bagian Footer */
+footer {
+    background-color: #3E2723;
+    color: #E0D7D0;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #5D4037;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+.btn:hover { background-color: #3E2723; }
+.kartu { border: 1px solid #D7CCC8; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+/* Gaya Formulir Input */
+.form-grup {
+    margin-bottom: 15px;
+}
+.form-grup label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    border: 2px solid #D7CCC8;
+    border-radius: 4px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+/* Feedback Visual Validasi (Wajib Tugas 7) */
+input:focus:invalid, select:focus:invalid {
+    border-color: #D32F2F; /* Merah saat belum valid/kosong */
+    background-color: #FFEBEE;
+}
+input:focus:valid, select:focus:valid {
+    border-color: #388E3C; /* Hijau saat format sudah benar */
+    background-color: #E8F5E9;
+}
+
+.opsi-inline label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 15px;
+}
